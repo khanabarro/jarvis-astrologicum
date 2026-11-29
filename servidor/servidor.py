@@ -4,7 +4,7 @@
 Serve o frontend e faz a ponte entre o chat da página e o Claude Code, que roda sem
 interface (claude -p) a partir da pasta jarvis/. Só Python padrão, sem dependências.
 
-  python3 servidor/servidor.py         -> http://127.0.0.1:8742
+  python3 servidor/servidor.py         -> http://127.0.0.1:8743
 """
 import glob
 import json

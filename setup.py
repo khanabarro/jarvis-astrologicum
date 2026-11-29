@@ -200,7 +200,7 @@ def perguntas():
     print("  Transforma notas, skills e conversas num grafo: o JARVIS acha as coisas sem ler arquivos inteiros\n"
           "  (economiza tokens) e o raciocínio aparece como constelações. A primeira extração gasta tokens do modelo de fundo.")
     cfg["graphify"] = sim("Usar o graphify?")
-    cfg["porta"] = int(perguntar("Porta do servidor local", str(EXEMPLO.get("porta", 8742))))
+    cfg["porta"] = int(perguntar("Porta do servidor local", str(EXEMPLO.get("porta", 8743))))
     return cfg
 
 
@@ -336,7 +336,7 @@ def main():
         cfg = perguntas()
     gerar(cfg, claude, uv)
     titulo("Pronto")
-    print(f"  Para abrir: dois cliques em \"Abrir Jarvis.command\" (ou ./jarvis.sh) → http://127.0.0.1:{cfg.get('porta', 8742)}")
+    print(f"  Para abrir: dois cliques em \"Abrir Jarvis.command\" (ou ./jarvis.sh) → http://127.0.0.1:{cfg.get('porta', 8743)}")
     if not ok:
         print("  Antes, instale o Claude Code e faça login (veja acima).")
     if not pasta_confiavel():

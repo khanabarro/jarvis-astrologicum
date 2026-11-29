@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Liga o servidor do JARVIS (se ainda não estiver ligado) e abre a galáxia no navegador.
 cd "$(dirname "$0")"
-PORTA=$(python3 -c 'import json;print(json.load(open("jarvis.config.json")).get("porta",8742))' 2>/dev/null || echo 8742)
+PORTA=$(python3 -c 'import json;print(json.load(open("jarvis.config.json")).get("porta",8743))' 2>/dev/null || echo 8743)
 URL="http://127.0.0.1:$PORTA"
 if ! curl -s -o /dev/null "$URL/api/saude"; then
   echo "Ligando o JARVIS…"

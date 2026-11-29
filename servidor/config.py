@@ -27,7 +27,7 @@ CEREBRO = CFG.get("cerebro", {})
 MODELOS = {m["nome"]: m["id"] for m in CEREBRO.get("modelos", [])} or {"Sonnet": "sonnet"}
 PADRAO = next((m["nome"] for m in CEREBRO.get("modelos", []) if m["id"] == CEREBRO.get("padrao")), next(iter(MODELOS)))
 FUNDO = CEREBRO.get("fundo") or "haiku"           # trabalho de fundo: painel, grafo, ações do Gmail sem API
-PORTA = int(CFG.get("porta", 8742))
+PORTA = int(CFG.get("porta", 8743))
 APPS = {a["id"]: a for a in CFG.get("apps", [])}
 
 

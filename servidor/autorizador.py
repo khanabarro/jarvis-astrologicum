@@ -13,7 +13,7 @@ import os
 import sys
 import urllib.request
 
-URL = os.environ.get("JARVIS_URL", "http://127.0.0.1:8742") + "/api/autorizacao/pedido"
+URL = os.environ.get("JARVIS_URL", "http://127.0.0.1:8743") + "/api/autorizacao/pedido"
 CONVERSA = os.environ.get("JARVIS_CONVERSA", "")
 NOME = os.environ.get("JARVIS_NOME", "O usuário")
 

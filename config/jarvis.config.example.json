@@ -28,5 +28,5 @@
   "conectores": { "gmail": true, "agenda": true, "drive": true },
   "google_api": false,
   "graphify": true,
-  "porta": 8742
+  "porta": 8743
 }
